@@ -1,0 +1,72 @@
+/* Center the content */
+.landing-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main content */
+.landing-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Headline */
+.landing-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  
+}
+
+/* Subtext */
+.landing-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Buttons */
+.landing-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+/* Login button */
+.login-btn {
+  background-color: #ffffff;
+  color: #764ba2;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  background-color: #f0f0f0;
+}
+
+/* Register button */
+.register-btn {
+  background-color: #ff6b6b;
+  color: #fff;
+}
+
+.register-btn:hover {
+  transform: scale(1.05);
+  background-color: #ff4b4b;
+}

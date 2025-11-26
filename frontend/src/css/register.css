@@ -1,0 +1,70 @@
+/* Full page background */
+.register-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Register card */
+.register-card {
+  
+  padding: 3rem 2rem;
+  border-radius: 10px;
+  
+
+  width: 100%;
+  text-align: center;
+}
+
+/* Headline */
+.register-card h2 {
+  margin-bottom: 0.5rem;
+  color: black;
+}
+
+/* Subtext */
+.register-card p {
+  margin-bottom: 2rem;
+  color: black;
+  font-size: 0.95rem;
+}
+
+/* RegisterForm adjustments */
+.register-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Buttons */
+.register-card button {
+  padding: 0.8rem 1rem;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #764ba2;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.register-card button:hover {
+  background-color: #667eea;
+  transform: scale(1.05);
+}
+
+/* Inputs */
+.register-card input {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  width: 100%;
+}
